@@ -1,0 +1,4 @@
+# NetWatch Custom IDS Rules
+ALERT tcp any any -> any 80 (msg:"Cleartext Password Transmitted in HTTP Body"; content:"password=";)
+ALERT tcp any any -> any 80 (msg:"Potential SQL Injection Attempt in Request"; content:"OR 1=1";)
+ALERT tcp any any -> any 22 (msg:"SSH Brute Force Probe";)
