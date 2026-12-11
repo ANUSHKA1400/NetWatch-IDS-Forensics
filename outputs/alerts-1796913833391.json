@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-12-10T14:43:53.685370Z",
+    "severity": "CRITICAL",
+    "category": "Cleartext Credential Exposure",
+    "src_ip": "192.168.1.105",
+    "dest_ip": "10.0.0.1",
+    "message": "Unencrypted password transmitted in HTTP payload to 10.0.0.1:80"
+  }
+]

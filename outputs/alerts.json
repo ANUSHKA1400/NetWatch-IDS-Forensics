@@ -1,10 +1,19 @@
 [
   {
-    "timestamp": "2026-12-09T07:29:11.492624Z",
+    "timestamp": "2026-12-10T19:16:36.515437Z",
     "severity": "CRITICAL",
     "category": "Cleartext Credential Exposure",
     "src_ip": "192.168.1.105",
     "dest_ip": "10.0.0.1",
-    "message": "Unencrypted password transmitted in HTTP payload to 10.0.0.1:80"
+    "message": "Unencrypted password payload transmitted in Packet Frame #1 to 10.0.0.1:80Unknown Endpoint",
+    "location": {
+      "frame_number": 1,
+      "protocol": "HTTP / TCP",
+      "src_port": 54321,
+      "dest_port": 80,
+      "endpoint": "POST Unknown Endpoint",
+      "evidence_snippet": "POST /login HTTP/1.1\r\nHost: target.local\r\nUser-Agent: Mozilla/5.0\r\n\r\nusername=admin&password=SuperSecret123!"
+    },
+    "remediation_rule": "sudo iptables -A INPUT -s 192.168.1.105 -j DROP"
   }
 ]
